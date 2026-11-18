@@ -1,0 +1,17 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+
+# Quarto / R Markdown render output
+*_files/
+*_cache/
+.quarto/
+*.html
+*.pdf
+*.tex
+*.log
+
+# macOS
+.DS_Store

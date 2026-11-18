@@ -11,12 +11,12 @@ R functions for STAT 1560 Week 11 that model bike-share requests as a non-homoge
 
 ## Example
 
-Requires the tidyverse and `sample_bike.csv`.
+Requires the tidyverse. The trip data are in `data/sample_bike.csv` (the file used in Week 10).
 
 ```r
 source("bike_functions.R")
 
-bikes <- read_csv("sample_bike.csv", col_types = cols(.default = col_character())) |>
+bikes <- read_csv("data/sample_bike.csv", col_types = cols(.default = col_character())) |>
   mutate(start_time = ymd_hms(start_time, tz = "UTC"),
          end_time = ymd_hms(end_time, tz = "UTC"))
 
